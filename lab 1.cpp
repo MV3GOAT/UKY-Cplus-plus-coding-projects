@@ -1,3 +1,9 @@
+/*course: CS215-140x
+Project: Lab 1
+Date: 01/15/26
+Purpose: Introduction to lab using VS code.
+Authoer: Max Probala
+*/
 #include <iostream>
 using namespace std;
 
@@ -5,7 +11,7 @@ int main()
 
 {
 
-    cout<<"Hi TA," <<endl;
+    cout<<"Hi Tyler," <<endl;
     cout<<"I am glad you are my TA," <<endl;
     cout<<"My name is Max Probala. Nice to meet you!" << endl <<endl;
 
