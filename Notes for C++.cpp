@@ -33,4 +33,16 @@ return 0;
 // counter--; // subtract 1 from counter
 
 // % operator computesthe remainder of an integerdivision
+int a;
+int b;
+int c;
+int d;
+cin >> a;
+cin >> b;
+cin >> c;
+cin >> d;
+
+int odd sum = 0;
+odd_sum = (a % 2 ) * a + (b % 2)
+int even_sum = 0;
 
