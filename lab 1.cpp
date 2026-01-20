@@ -13,7 +13,7 @@ int main()
 
     cout<<"Hi Tyler," <<endl;
     cout<<"I am glad you are my TA," <<endl;
-    cout<<"My name is Max Probala. Nice to meet you!" << endl <<endl;
+    cout<<"My name is Max Probala. Nice to meet you!" << endl;
 
 cout<<"this is a snowman" << endl;
 
