@@ -125,9 +125,75 @@ string response;
 
 string fname = "Harry";
 string lname = "morgan";
-string name = fname + " " + last name;
+string name = fname + " " + last name;  
 
 
+
+
+
+string yourFname, BF_Fname;
+cout << "please real:";
+cin >> BF_Fname;
+
+boolean value (true or false)
+
+bool variablename ;
+bool var name = Booleanvalue;
+
+bool done;
+bool datavalid = true;
+bool printready = false;
+
+
+!=
+not equal 
+
+
+int a =2;
+a = 5;
+
+int a = 2;
+
+if (a == 5)
+
+{
+
+
+
+
+}
+
+
+
+
+
+add truth table at some point
+
+
+
+!(A && B)
+is
+!A || !b
+
+!(A || B)
+is
+!A && !B
+
+
+
+
+
+(input != "Q" && input != "q")
+
+
+
+
+
+
+if (cond)
+
+adfadf
+else
 
 
 */
