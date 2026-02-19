@@ -190,10 +190,37 @@ is
 
 
 
-if (cond)
-
-adfadf
+if (condition)
+{}
+adfadf;
 else
+erer;
+
+}
+
+
+
+switch (epression)
+
+case constat
+
+case constant expressiopn
+
+
+
+cout<<"what day and course"
+cin>>day
+switch (day)
+
+{
+
+case 1: << "cs216"<<endl;
+
+}
+
+x`
+string response;
+
 
 
 */
